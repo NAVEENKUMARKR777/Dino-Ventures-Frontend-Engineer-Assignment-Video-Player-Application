@@ -1,46 +1,112 @@
-# Getting Started with Create React App
+# Video Player Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A mobile-first video player application built with React, TypeScript, and Tailwind CSS. Features a YouTube-like interface with smooth playback, gesture-based interactions, and a Picture-in-App mini-player.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+### Core Features
+- **Home Page Video Feed**: Scrollable list of videos grouped by category
+- **Full-Page Video Player**: Custom controls with play/pause, skip forward/backward, and seek bar
+- **In-Player Video List**: Swipe up to reveal related videos from the same category
+- **Picture-in-App Mini-Player**: Drag down to minimize video to bottom dock
+- **Responsive Design**: Mobile-first design that works seamlessly on all devices
 
-### `npm start`
+### Interactive Elements
+- **Video Cards**: Thumbnail, title, duration, and category badge
+- **Smooth Transitions**: Fluid animations between list view and player view
+- **Touch Gestures**: Drag-to-minimize, swipe gestures for video list
+- **Auto-play**: Videos start playing immediately when selected
+- **Video Switching**: Instant video switching from the in-player list
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### Technical Features
+- **TypeScript**: Type-safe development
+- **Tailwind CSS**: Modern utility-first styling
+- **Component Architecture**: Clean, maintainable code structure
+- **State Management**: Efficient React state management
+- **Performance**: Optimized for 60fps animations
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Setup Instructions
 
-### `npm test`
+### Prerequisites
+- Node.js (version 14 or higher)
+- npm or yarn
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Installation
 
-### `npm run build`
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd video-player-app
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. Install dependencies:
+```bash
+npm install
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. Start the development server:
+```bash
+npm start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+4. Open [http://localhost:3000](http://localhost:3000) to view the application in your browser.
 
-### `npm run eject`
+### Build for Production
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+```bash
+npm run build
+```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+This creates an optimized production build in the `build` folder.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Project Structure
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+```
+src/
+├── components/
+│   ├── VideoCard.tsx      # Individual video card component
+│   ├── VideoFeed.tsx      # Main video feed with categories
+│   ├── VideoPlayer.tsx    # Full-page video player
+│   └── MiniPlayer.tsx     # Picture-in-App mini player
+├── data/
+│   └── videos.ts          # Video dataset
+├── types/
+│   └── index.ts           # TypeScript type definitions
+├── App.tsx                # Main application component
+└── index.css              # Global styles with Tailwind
+```
 
-## Learn More
+## Usage
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. **Browse Videos**: Scroll through the home feed to see videos organized by category
+2. **Play Video**: Click on any video card to open the full-screen player
+3. **Control Playback**: Use the custom controls to play/pause, skip forward/backward
+4. **Related Videos**: Click "Show Related Videos" to see more videos from the same category
+5. **Mini Player**: Drag the video down to minimize it to the bottom mini-player
+6. **Restore Video**: Click the mini-player or restore button to go back to full-screen
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Technologies Used
+
+- **React 18**: Modern React with hooks
+- **TypeScript**: Type-safe JavaScript
+- **Tailwind CSS**: Utility-first CSS framework
+- **Create React App**: Development and build tooling
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests if applicable
+5. Submit a pull request
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
